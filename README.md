@@ -1,75 +1,96 @@
-# React + TypeScript + Vite
+# Northstar Cleaning Services
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive business website concept for a professional cleaning company, built with React, TypeScript, and modern CSS.
 
-Currently, two official plugins are available:
+**Live Demo:** https://northstar-cleaning-eight.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Overview
 
-## React Compiler
+Northstar is a frontend website project designed to give a cleaning business a professional online presence. It presents the company's services, introduces the business, highlights its benefits, and provides a contact form interface for potential customers.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The project focuses on responsive design, accessibility, performance, and maintainable React component architecture.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Responsive layouts for desktop, tablet, and mobile.
+- Navigation with a mobile menu.
+- Hero section with clear calls to action.
+- Service cards for different cleaning services.
+- About and Why Choose Us sections.
+- Contact form with client-side validation.
+- Responsive footer with navigation and contact information.
+- Optimized WebP images.
+- SEO metadata and robots.txt.
+- Accessible form labels and navigation targets.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Tech Stack
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- React
+- TypeScript
+- Vite
+- CSS
+- HTML5
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Performance and Quality
 
+Lighthouse audit results from the production preview:
+
+| Category | Mobile | Desktop |
+|---|---:|---:|
+| Performance | 98 | 100 |
+| Accessibility | 100 | 100 |
+| Best Practices | 100 | 100 |
+| SEO | 100 | 100 |
+
+These scores are audit results, not a guarantee of identical performance on every device or network.
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/sameershah7/northstar-cleaning.git
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Navigate into the project:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+cd northstar-cleaning
 ```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+Run the linter:
+
+```bash
+npm run lint
+```
+
+## Contact Form Note
+
+The contact form currently demonstrates frontend behavior, including input handling, browser validation, and success feedback. It does not yet send messages to a backend or email service.
+
+## Project Status
+
+Frontend implementation completed and deployed.
+
+## Links
+
+- **Live Website:** https://northstar-cleaning-eight.vercel.app/
+- **GitHub Repository:** https://github.com/sameershah7/northstar-cleaning
