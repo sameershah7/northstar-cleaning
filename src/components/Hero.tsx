@@ -38,9 +38,12 @@ function Hero() {
 
                 <div className="hero-image-wrapper">
                     <img
-                        src="/images/cleaning-team.jpg"
+                        src="images/optimized/cleaning-team.webp"
                         alt="Professional cleaners working in a modern living room"
-                        className="hero-image"
+                        className="hero-propertyimage"
+                        loading="eager"
+                        fetchPriority="high"
+                        decoding="async"
                     />
                 </div>
 

@@ -31,9 +31,11 @@ function About() {
 
                     <div className="about-image-wrapper">
                         <img
-                            src="images/professional-cleaning-team.jpg"
+                            src="images/optimized/professional-cleaning-team.webp"
                             className="about-image"
                             alt="Professional cleaning team working together"
+                            loading="lazy"
+                            decoding="async"
                         />
                     </div>
 

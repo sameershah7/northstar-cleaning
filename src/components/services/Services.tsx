@@ -3,17 +3,17 @@ import "./services.css"
 
 const servicesData = [
     {
-        image: "/images/residential-cleaning.jpg",
+        image: "images/optimized/residential-cleaning.webp",
         service: "Residential Cleaning",
         description: "Homes, apartments and living spaces"
     },
     {
-        image: "/images/commercial-cleaning.jpg",
+        image: "images/optimized/commercial-cleaning.webp",
         service: "Commercial Cleaning",
         description: "Offices and business spaces",
     },
     {
-        image: "/images/deep-cleaning.jpg",
+        image: "images/optimized/deep-cleaning.webp",
         service: "Deep Cleaning",
         description: "Detailed cleaning for difficult areas",
     }

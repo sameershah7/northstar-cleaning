@@ -10,6 +10,8 @@ function ServiceCard({ image, service, description }: ServiceCardProps) {
                 className="service-card-image"
                 src={image}
                 alt={`${service} service`}
+                loading="lazy"
+                decoding="async"
             />
             <h3 className="service-title">{service}</h3>
             <p className="service-description">{description}</p>

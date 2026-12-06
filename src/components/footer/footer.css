@@ -32,6 +32,19 @@
     transition: color 0.2s ease;
 }
 
+.footer-links a,
+.footer-services a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding-inline: 8px;
+}
+
+.footer-links li,
+.footer-services li {
+    margin-bottom: 8px;
+}
+
 .footer a:hover {
     color: white;
 }

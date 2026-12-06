@@ -51,9 +51,11 @@ function WhyChooseUs() {
                     </div>
                     <div className="why-choose-us-image-wrapper">
                         <img
-                            src="images/why-choose-us-cleaning.jpg"
+                            src="images/optimized/why-choose-us-cleaning.webp"
                             alt="Professional cleaner preparing a living room"
                             className="why-choose-us-image"
+                            loading="lazy"
+                            decoding="async"
                         />
                     </div>
                 </div>
