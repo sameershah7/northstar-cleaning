@@ -10,6 +10,18 @@ Northstar is a frontend website project designed to give a cleaning business a p
 
 The project focuses on responsive design, accessibility, performance, and maintainable React component architecture.
 
+
+## Screenshots
+
+### Desktop Homepage
+![Desktop Homepage](screenshots/desktop-homepage.png)
+
+### Mobile Homepage
+![Mobile Homepage](screenshots/mobile-homepage.png)
+
+### Services Section
+![Services Section](screenshots/services-section.png)
+
 ## Features
 
 - Responsive layouts for desktop, tablet, and mobile.
